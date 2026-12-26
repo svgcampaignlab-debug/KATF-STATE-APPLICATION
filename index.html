@@ -676,6 +676,100 @@ body[data-r="home"] main{padding-top:0}
 @keyframes ibreath{50%{transform:scale(1.12);box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 3px 0 #08543a,0 0 0 6px rgba(63,207,142,.25)}}
 .instb-body ol{margin:8px 0;padding-left:22px;line-height:1.9;font-family:var(--ml-d);font-weight:600}
 @media(max-width:400px){.hh-row{gap:9px}.instbtn{width:56px;min-height:58px}.hh-row h2{font-size:21px}.b58{width:56px;height:56px}}
+/* ================= HISTORY PAGE ================= */
+.hhero{position:relative;isolation:isolate;overflow:hidden;margin:0 0 12px;padding:24px 16px 18px;border-radius:26px;text-align:center;color:#fff;background:radial-gradient(120% 90% at 50% 0,#137a5c,var(--em) 50%,var(--em2));border:1px solid rgba(233,185,73,.45);box-shadow:0 18px 36px rgba(6,51,40,.25)}
+.hh-pat{position:absolute;inset:0;z-index:-1;background-image:var(--pat);background-size:60px;-webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%)}
+.hlogo{display:inline-grid;place-items:center;width:78px;height:78px;border-radius:50%;background:#fff;padding:3px;box-shadow:0 0 0 3px var(--gold),0 10px 22px rgba(0,0,0,.35)}
+.hlogo img{border-radius:50%}
+.hhero small{display:block;margin-top:10px;font-family:var(--ml-d);font-weight:800;font-size:12.5px;letter-spacing:.08em;color:var(--gold2)}
+.hhero h2{margin:4px 0 0;font-family:var(--ml-d);font-weight:800;font-size:clamp(22px,6vw,32px);line-height:1.2}
+.hhero p{margin:4px 0 0;font-family:var(--ml-d);font-weight:700;font-size:15px;color:#d9efe5}
+.hhero .arn{margin-top:4px;font-family:var(--ar);font-size:19px;color:var(--gold2);direction:rtl}
+.hmiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:14px}
+.hmiles div{padding:9px 3px 8px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,226,143,.3)}
+.hmiles b{display:block;font-family:var(--en);font-weight:900;font-size:clamp(17px,5vw,24px);color:var(--gold2);line-height:1.1}
+.hmiles small{margin:2px 0 0;font-size:10.5px;letter-spacing:0;color:#e6f4ee;line-height:1.25;font-weight:700}
+.hnav{position:sticky;top:calc(var(--topH) + env(safe-area-inset-top,0px) + 4px);z-index:5;margin:0 -14px 6px;padding:8px 14px;background:linear-gradient(var(--bg) 70%,rgba(247,244,234,0))}
+.hsec{margin:22px 0 0;scroll-margin-top:90px}
+.hsh{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-family:var(--ml-d);font-weight:800;font-size:clamp(20px,5.4vw,26px);color:var(--em)}
+.hsh .gi3{width:42px;height:42px;border-radius:14px}.hsh .gi3 svg{width:21px;height:21px}
+.hsh::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--gold),transparent)}
+.hsec p{margin:0 0 10px;font-size:16.5px;line-height:1.9;color:#26372f}
+.hintro{position:relative;padding:18px 16px 8px;border-radius:22px;background:linear-gradient(180deg,#fffdf6,#f8f0d9);border:1px solid #ecd9a0;box-shadow:0 10px 24px rgba(10,77,58,.08)}
+.hintro::before{content:"“";position:absolute;right:14px;top:-6px;font-family:Georgia,serif;font-size:80px;color:rgba(200,137,43,.25);line-height:1}
+.hintro h4{margin:0 0 8px;font-family:var(--ml-d);font-weight:800;font-size:18px;color:#a36d12}
+.hintro p:first-of-type::first-letter{font-family:var(--ml-d);font-weight:800;font-size:1.6em;color:var(--em)}
+.hfacts{display:grid;gap:10px;margin-top:12px}
+.hf{padding:12px 14px;border-radius:18px;background:#fff;border:1px solid #ece4cc;box-shadow:0 6px 14px rgba(10,77,58,.06)}
+.hf span{display:block;font-family:var(--ml-d);font-weight:700;font-size:13px;color:#a36d12}
+.hf>b{display:block;font-family:var(--ml-d);font-weight:800;font-size:16.5px;color:var(--em)}
+.hflow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px}
+.hflow b{padding:5px 11px;border-radius:12px;background:linear-gradient(160deg,#13a06e,#0a6b4a);color:#fff;font-family:var(--ml-d);font-weight:800;font-size:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.hflow i{font-style:normal;font-weight:900;color:var(--gold)}
+/* timeline */
+.htl{position:relative;display:grid;gap:16px;padding-left:4px}
+.htl::before{content:"";position:absolute;left:39px;top:10px;bottom:10px;width:3px;border-radius:2px;background:linear-gradient(var(--gold),var(--em3),#3d6bd8)}
+.hev{position:relative;display:grid;grid-template-columns:80px 1fr;gap:10px;align-items:start;animation:tileIn .5s both;animation-delay:calc(var(--i)*60ms)}
+.hyr{position:sticky;top:130px;display:flex;justify-content:center}
+.hyr b{position:relative;z-index:1;display:grid;place-items:center;min-width:72px;padding:9px 6px;border-radius:16px;text-align:center;font-family:var(--en);font-weight:900;font-size:16px;line-height:1.1;color:#fff;background:linear-gradient(160deg,#18b07c,var(--em) 70%);box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--gold),0 8px 16px rgba(10,77,58,.25)}
+.hcard{padding:14px 15px 6px;border-radius:20px;background:#fff;border:1px solid #ece4cc;box-shadow:0 2px 0 #e6dcc0,0 10px 22px rgba(10,77,58,.08)}
+.hcard h4{margin:0 0 8px;font-family:var(--ml-d);font-weight:800;font-size:18px;line-height:1.35;color:var(--em)}
+.hcard .yr{display:inline-block;margin-bottom:6px;padding:2px 10px;border-radius:10px;background:var(--em3);color:#fff;font-family:var(--en);font-weight:800;font-size:13px}
+.hsubt{margin:4px 0 8px;font-family:var(--ml-d);font-weight:800;font-size:15px;color:#a36d12}
+.hkv{display:grid;gap:6px;margin:0 0 12px}
+.hkv div{display:grid;grid-template-columns:minmax(90px,38%) 1fr;gap:10px;align-items:baseline;padding:9px 12px;border-radius:14px;background:linear-gradient(90deg,#f3faf6,#fffdf6);border:1px solid #dfeee6}
+.hkv span{font-family:var(--ml-d);font-weight:700;font-size:13.5px;color:#5b6f66;overflow-wrap:anywhere}
+.hkv b{font-family:var(--ml-d);font-weight:800;font-size:15px;color:var(--em)}
+.himg{margin:6px 0 10px;border-radius:14px;cursor:zoom-in}
+/* leaders */
+.hlead{font-family:var(--ml-d);font-weight:600;color:#5b6f66!important;font-size:15px!important}
+.hldr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+.hl{display:flex;align-items:center;gap:12px;padding:11px 13px;border-radius:18px;background:#fff;border:1px solid #ece4cc;box-shadow:0 6px 14px rgba(10,77,58,.06);animation:tileIn .45s both;animation-delay:calc(var(--i)*45ms)}
+.hl b{display:block;font-family:var(--ml-d);font-weight:800;font-size:15.5px;line-height:1.3;color:var(--ink)}
+.hl small{display:inline-block;margin-top:3px;padding:1px 9px;border-radius:9px;background:linear-gradient(90deg,var(--gold2),var(--gold));color:#3a2a05;font-family:var(--ml-d);font-weight:800;font-size:12px}
+.hl.fnd{grid-column:1/-1;background:linear-gradient(120deg,#fffaf0,#fff);border-color:#ecd9a0;box-shadow:0 0 0 2px rgba(233,185,73,.35),0 10px 20px rgba(10,77,58,.08)}
+.hl.fnd .av{width:56px!important;height:56px!important;font-size:22px!important}
+.hl.fnd b{font-size:17px}
+.hnote2:empty{display:none}
+/* goals */
+.hgoals{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.hgoals li{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border-radius:18px;background:#fff;border:1px solid #ece4cc;box-shadow:0 6px 14px rgba(10,77,58,.06);animation:tileIn .45s both;animation-delay:calc(var(--i)*40ms)}
+.hgoals span{flex:0 0 auto;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-family:var(--en);font-weight:900;font-size:16px;color:#fff;background:linear-gradient(160deg,#9a6ee6,#7d4bd1 60%,#5a2fb0);box-shadow:inset 0 2px 0 rgba(255,255,255,.35)}
+.hgoals p{margin:0!important;font-size:15.5px!important;line-height:1.75!important}
+/* note */
+.hnote{display:flex;gap:14px;align-items:flex-start;padding:16px 15px 6px;border-radius:22px;background:linear-gradient(120deg,#eef8f3,#fffdf6);border:1px solid #cfe7da;box-shadow:0 10px 22px rgba(10,77,58,.07)}
+.hnote h4{margin:2px 0 8px;font-family:var(--ml-d);font-weight:800;font-size:17px;color:var(--em)}
+/* wings */
+.hwings{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.hw{padding:14px 15px 6px;border-radius:22px;background:#fff;border:1px solid #ece4cc;box-shadow:0 2px 0 #e6dcc0,0 10px 22px rgba(10,77,58,.08);animation:tileIn .45s both;animation-delay:calc(var(--i)*50ms)}
+.hwh{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.hwh h4{margin:0;font-family:var(--ml-d);font-weight:800;font-size:17px;line-height:1.3;color:var(--em)}
+.hw p{font-size:15.5px!important;line-height:1.8!important}
+.gi3.wimg{background:#fff}.gi3.wimg::before{display:none}.gi3.wimg img{position:relative;width:38px;height:38px;object-fit:contain}
+/* publications */
+.hpub{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:16px;border-radius:22px;background:linear-gradient(120deg,#fff4f2,#fffdf6);border:1px solid #f3d2cc;box-shadow:0 10px 22px rgba(10,77,58,.07)}
+.hpubi{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;min-width:92px}
+.hpubi b{font-family:var(--ml-d);font-weight:800;font-size:15px;color:#b3261e}
+.hpubi small{font-family:var(--ml-d);font-weight:700;font-size:11.5px;color:#7a5b55}
+.hpubt p{margin:0 0 8px!important}
+@media(max-width:600px){
+ .hev{grid-template-columns:62px 1fr;gap:8px}
+ .htl::before{left:30px}
+ .hyr b{min-width:58px;font-size:13.5px;padding:8px 4px;border-radius:14px}
+ .hyr{top:126px}
+ .hpub{grid-template-columns:1fr}
+ .hsec p{font-size:16px}
+}
+.yrp{display:none}
+@media(max-width:600px){
+ .htl{gap:14px;padding-left:0}
+ .htl::before{left:10px;top:14px}
+ .hev{grid-template-columns:1fr;padding-left:28px}
+ .hev::before{content:"";position:absolute;left:3px;top:18px;width:17px;height:17px;border-radius:50%;background:#fff;border:4px solid var(--em3);box-shadow:0 0 0 3px var(--bg)}
+ .hyr{display:none}
+ .yrp{display:inline-block;margin:0 0 8px;padding:3px 12px;border-radius:12px;font-family:var(--en);font-weight:900;font-size:14px;color:#fff;background:linear-gradient(160deg,#18b07c,var(--em));box-shadow:0 0 0 2px var(--gold)}
+ .hnote{padding:14px 14px 4px}
+}
 
 </style>
 </head>
@@ -1231,11 +1325,23 @@ const SEED_SECTIONS=[
 ];
 
 const SEED_HISTORY=[
-{uid:'h1',year:'1958',title:'KATF രൂപീകരണം',text:'കേരളത്തിലെ അറബി അധ്യാപകരുടെ കൂട്ടായ്മയായി കേരള അറബിക് ടീച്ചേഴ്സ് ഫെഡറേഷൻ (إتحاد معلمي العربية بكيرلا) 1958 ൽ സ്ഥാപിതമായി.',img:''},
-{uid:'h2',year:'1974',title:'സർക്കാർ അംഗീകാരം',text:'GO (MS) 48/74 F.Edn. dt. 8.3.74, GO (MS) 207/74 PD dt. 28.8.74 എന്നീ ഉത്തരവുകൾ പ്രകാരം കേരള സർക്കാർ അംഗീകാരം ലഭിച്ചു.',img:''},
-{uid:'h3',year:'',title:'ആസ്ഥാനം',text:'തിരുവനന്തപുരം ചെമ്പക നഗറിലെ സി.എച്ച്. മുഹമ്മദ് കോയ അറബിക് അക്കാദമി സംഘടനയുടെ ഔദ്യോഗിക ഓഫീസ്. സംഘടനയുടെ മുഖപത്രം "അൽ ഇത്തിഹാദ്".',img:''},
-{uid:'h4',year:'2023-24',title:'സംസ്ഥാന ഭാരവാഹികൾ 2023-24',text:'പ്രസിഡന്റ്: ടി.പി. അബ്ദുൽ ഹഖ്\nജനറൽ സെക്രട്ടറി: എം.എ. ലത്തീഫ്\nട്രഷറർ: കെ.എ. മാഹീൻ ബാഖവി\nസീനിയർ വൈസ് പ്രസിഡന്റ്: എം.ടി. സൈനുൽ ആബിദീൻ\nഓർഗനൈസിംഗ് സെക്രട്ടറി: എ.പി. ബഷീർ\nഹെഡ് ക്വാർട്ടേഴ്സ് സെക്രട്ടറി: എം.എ. റഷീദ് മദനി',img:''},
-{uid:'h5',year:'2026-27',title:'നിലവിലെ സംസ്ഥാന നേതൃത്വം',text:'പ്രസിഡന്റ്: എം.ടി. സൈനുൽ ആബിദീൻ\nജനറൽ സെക്രട്ടറി: മൻസൂർ മാടമ്പാട്ട്\nട്രഷറർ: എ.പി. ബഷീർ',img:''}
+{uid:'hx01',kind:'intro',o:1,year:'',title:'കേരളത്തിലെ ഏറ്റവും വലിയ ഭാഷാധ്യാപക സംഘടന',text:'കേരളത്തിലെ പൊതുവിദ്യാലയങ്ങളിൽ ഒന്ന് മുതൽ 12 വരെ ക്ലാസുകളിൽ പഠിപ്പിക്കുന്ന അറബി അധ്യാപകരിൽ 95 ശതമാനവും അംഗങ്ങളായിട്ടുള്ള കേരളത്തിലെ ഏറ്റവും വലിയ ഭാഷാധ്യാപക സംഘടനയാണ് കേരള അറബിക് ടീച്ചേഴ്‌സ് ഫെഡറേഷൻ (KATF). എൽ.പി., യു.പി., ഹൈസ്കൂൾ, ഹയർ സെക്കൻഡറി വിഭാഗങ്ങളിലെ അറബിക് അധ്യാപകരുടെ പ്രാതിനിധ്യ സംഘടനയായ KATF-ന് ഒരു നൂറ്റാണ്ടിലേറെ നീളുന്ന ഭാഷാപരവും സംഘടനാപരവുമായ പാരമ്പര്യമാണുള്ളത്.',img:''},
+{uid:'hx02',kind:'facts',o:2,year:'',title:'ഒറ്റനോട്ടത്തിൽ',text:'സംസ്ഥാന ആസ്ഥാനം: ചെമ്പക നഗർ, തിരുവനന്തപുരം\nസംഘടനാ ഘടകങ്ങൾ: ഉപജില്ലാ തലം › വിദ്യാഭ്യാസ ജില്ലാ തലം › റവന്യൂ ജില്ലാ തലം › സംസ്ഥാന തലം',img:''},
+{uid:'hx03',kind:'timeline',o:3,year:'1944',title:'തുടക്കം: കേരള അറബിക് പണ്ഡിറ്റ് യൂണിയൻ',text:'കെ.എ.ടി.എഫ്.-ന്റെ ആദ്യകാല സംഘടനാ വേര് 1944-ലാണ് രൂപപ്പെട്ടത്. മലപ്പുറം ഗവൺമെന്റ് ഹൈസ്കൂൾ അധ്യാപകനായിരുന്ന കരുവള്ളി മുഹമ്മദ് മൗലവി സ്ഥാപിച്ച "കേരള അറബിക് പണ്ഡിറ്റ് യൂണിയൻ" എന്ന കൂട്ടായ്മയ്ക്ക് ഫലക്കി മുഹമ്മദ് മൗലവി നേതൃത്വം നൽകി. അറബി ഭാഷാ പഠനം ശക്തിപ്പെടുത്തുന്നതിലും അധ്യാപകരുടെ സേവന-വേതന ആവശ്യങ്ങൾ ഉന്നയിക്കുന്നതിലും ഈ യൂണിയൻ തുടക്കമിട്ടു.',img:''},
+{uid:'hx04',kind:'timeline',o:4,year:'1958',title:'പ്രൈമറി സ്കൂളുകളിൽ അറബി പഠനം',text:'1958-ൽ കേരളത്തിലെ പ്രൈമറി സ്കൂളുകളിൽ അറബി പഠനത്തിന് സർക്കാർ അനുമതി നൽകിയതോടെ പുതിയ അധ്യാപക നിര ഉയർന്നുവന്നു. മലബാറിലെ പ്രൈമറി നിയമനങ്ങളിൽ തിരൂരിൽ യോഗ്യത നേടിയ അധ്യാപകരായി കുഞ്ഞഹമ്മദ് കുട്ടി (കോട്ട് എ.യു.പി. സ്കൂൾ), പി. അബ്ദുള്ള (തിരൂർ കൈതവളപ്പ് എ.എം.ജെ.ബി. സ്കൂൾ), കുഞ്ഞിബാവ മുസ്ലിയാർ (ഏഴൂർ എ.എം.യു.പി. സ്കൂൾ) എന്നിവർ ശ്രദ്ധേയരായിരുന്നു.',img:''},
+{uid:'hx05',kind:'timeline',o:5,year:'05.11.1958',title:'തിരൂരിൽ അറബിക് ടീച്ചേഴ്സ് അസോസിയേഷൻ',text:'കക്കാട് അബ്ദുള്ള മൗലവി ജോലിയിൽ പ്രവേശിച്ച ഘട്ടത്തിൽ, നിയമനാംഗീകാരവും അധ്യാപകരുടെ അവകാശങ്ങളും മുൻനിർത്തി തിരൂരിൽ "അറബിക് ടീച്ചേഴ്സ് അസോസിയേഷൻ" രൂപീകരിക്കപ്പെട്ടു. കുഞ്ഞിബാവ മുസ്ലിയാർ പ്രസിഡന്റും കക്കാട് അബ്ദുള്ള മൗലവി സെക്രട്ടറിയും കുഞ്ഞഹമ്മദ് കുട്ടി ഖജാഞ്ചിയുമായി പ്രവർത്തിച്ച ഈ സമിതി, അന്നത്തെ തിരൂർ എം.എൽ.എ. മർഹൂം ബാവാ ഹാജിയുടെ പിന്തുണയോടെ സർക്കാരിലേക്ക് നിരവധി നിവേദനങ്ങൾ സമർപ്പിച്ചു. തുടർന്ന് കൂടുതൽ നിയമനങ്ങൾ നടന്നതോടെ സംഘടന വിപുലീകരിക്കുകയും സി.കെ. കയ്മലശ്ശേരി പ്രസിഡന്റായി തിരഞ്ഞെടുക്കപ്പെടുകയും ചെയ്തു.',img:''},
+{uid:'hx06',kind:'timeline',o:6,year:'1958',title:'KATF ഔദ്യോഗികമായി രൂപീകരിക്കപ്പെട്ടു – മലപ്പുറം',text:'ചന്ദ്രിക ദിനപത്രത്തിൽ വന്ന കരുവള്ളി മുഹമ്മദ് മൗലവിയുടെ ആഹ്വാനത്തെത്തുടർന്ന് കേരള അറബിക് പണ്ഡിറ്റ് യൂണിയനും തിരൂരിലെ അറബിക് ടീച്ചേഴ്സ് അസോസിയേഷനും ഒരുമിച്ച് യോഗം ചേർന്നു. തിരൂരിൽ നിന്ന് സി.കെ. കയ്മലശ്ശേരിയും തിരുകൊച്ചി ഭാഗത്തുനിന്ന് ആലുവ അബ്ദുള്ള സാഹിബും കൊച്ചി മുഹമ്മദ് സാഹിബും പങ്കെടുത്ത ഈ ചരിത്രസംഗമത്തിലൂടെ 1958-ൽ മലപ്പുറത്ത് വെച്ച് കേരള അറബിക് ടീച്ചേഴ്‌സ് ഫെഡറേഷൻ (KATF) ഔദ്യോഗികമായി രൂപീകരിക്കപ്പെട്ടു.\nപ്രഥമ നേതൃത്വം:\nപ്രസിഡന്റ്: കരുവള്ളി മുഹമ്മദ് മൗലവി\nസെക്രട്ടറി: കൊച്ചി മുഹമ്മദ് സാഹിബ്\nട്രഷറർ: ആലിക്കുട്ടി മുസ്ലിയാർ (കൊണ്ടോട്ടി)',img:''},
+{uid:'hx07',kind:'timeline',o:7,year:'1974',title:'ഔദ്യോഗിക സർക്കാർ അംഗീകാരം',text:'അധ്യാപക പ്രാതിനിധ്യത്തിന്റെയും തുടർച്ചയായ ഇടപെടലുകളുടെയും ഫലമായി 1974-ൽ പുറപ്പെടുവിച്ച രണ്ട് ഉത്തരവുകളിലൂടെ സർക്കാർ KATF-ന് ഔദ്യോഗിക അംഗീകാരം നൽകി:\nGO(MS) 48/74/G.Edn (08/03/1974): പൊതുവിദ്യാഭ്യാസ വകുപ്പിന്റെ അംഗീകാരം\nGO(MS) 207/74/PD (28/08/1974): സർക്കാർ അംഗീകാരം',img:''},
+{uid:'hx08',kind:'leaders',o:8,year:'',title:'സംഘടനയുടെ മുൻകാല നേതാക്കന്മാർ',text:'കരുവള്ളി മുഹമ്മദ് മൗലവി (സ്ഥാപക പ്രസിഡന്റ്)\nഫലക്കി മുഹമ്മദ് മൗലവി\nസി.കെ. കയ്മലശ്ശേരി\nപ്രൊഫസർ മങ്കട അബ്ദുൽ അസീസ് മൗലവി\nപി. ഹുസൈൻ മദനി\nപി.കെ. അഹമ്മദലി മദനി\nകൊളത്തൂർ മുഹമ്മദ് മൗലവി\nകക്കാട് അബ്ദുല്ല മൗലവി',img:''},
+{uid:'hx09',kind:'goals',o:9,year:'',title:'സംഘടനയുടെ ഉദ്ദേശ്യലക്ഷ്യങ്ങൾ',text:'അറബിക് അധ്യാപനം കൂടുതൽ കാര്യക്ഷമമാക്കാൻ ഉചിതമായ മാർഗങ്ങൾ ആവിഷ്കരിക്കുകയും അറബി ഭാഷാ പഠനത്തിന് പ്രോത്സാഹനം നൽകുകയും ചെയ്യുക.\nഅധ്യാപക സമൂഹത്തിന്റെ, വിശേഷാൽ അറബി അധ്യാപകരുടെ അവകാശസംരക്ഷണത്തിനും പ്രശ്നപരിഹാരത്തിനും വേണ്ടി പ്രവർത്തിക്കുക.\nസംഘടനയുടെ ലക്ഷ്യങ്ങൾക്ക് അനുയോജ്യമായ വിധം സന്ദർഭോചിതമായി ഇതര അധ്യാപക സംഘടനകളുമായും സാമൂഹിക-സാംസ്കാരിക സംഘടനകളുമായും സഹകരിച്ച് പ്രവർത്തിക്കുക.\nപൊതുവിദ്യാഭ്യാസ സംരക്ഷണത്തിനും ഗുണമേന്മയുള്ള വിദ്യാഭ്യാസം ഉറപ്പുവരുത്താനും പ്രവർത്തിക്കുക.\nപൊതുസമൂഹത്തിന്റെ വിദ്യാഭ്യാസപരവും സാംസ്കാരികവും സാമൂഹികവുമായ പുരോഗതിക്ക് വേണ്ട പദ്ധതികൾ ആവിഷ്കരിച്ച് നടപ്പിലാക്കുക.\nഉന്നത വിദ്യാഭ്യാസം ഉൾപ്പെടെ അറബി ഭാഷാ പഠനത്തിന് കൂടുതൽ അവസരങ്ങൾ സൃഷ്ടിക്കുകയും അതിനായി പ്രയത്നിക്കുകയും ചെയ്യുക.\nജീവകാരുണ്യ പ്രവർത്തനങ്ങൾക്ക് പ്രോത്സാഹനം നൽകുകയും സന്നദ്ധ പ്രവർത്തനങ്ങൾക്ക് നേതൃത്വം നൽകുകയും ചെയ്യുക.\nരാഷ്ട്രപുരോഗതിക്കും നന്മയ്ക്കും വേണ്ട പ്രവർത്തനങ്ങൾ ആസൂത്രണം ചെയ്ത് നടപ്പിലാക്കുക.',img:''},
+{uid:'hx10',kind:'note',o:10,year:'',title:'സമകാലിക പ്രവർത്തനങ്ങൾ',text:'തസ്തിക നിർണ്ണയം, യോഗ്യതാ മാനദണ്ഡങ്ങൾ, പ്രവൃത്തിദിനങ്ങൾ, കെ.ഇ.ആർ. ചട്ടങ്ങൾക്കനുസൃതമായ ഹിതപരിശോധന എന്നിവയിൽ ഭരണപരവും നിയമപരവുമായ ഇടപെടലുകൾ KATF തുടരുന്നു. 2024-ലെ അധിക പ്രവൃത്തിദിന വിഷയത്തിൽ കേരള ഹൈക്കോടതിയിൽ (W.P.(C) No. 21811/2024 & അനുബന്ധ കേസുകൾ) കക്ഷിചേർന്ന് നടത്തിയ നിയമപോരാട്ടവും ശ്രദ്ധേയമാണ്.',img:''},
+{uid:'hx11',kind:'wing',o:11,year:'',title:'ഐടി വിങ്ങും എഐ (AI) പരിശീലനങ്ങളും',text:'അറബിക് അധ്യാപകർക്ക് മാത്രമല്ല, പൊതുവിദ്യാഭ്യാസ മേഖലയിലെ മറ്റ് അധ്യാപകർക്കും സർക്കാർ ഉദ്യോഗസ്ഥർക്കും ബാങ്ക് ഓഫീസർമാർക്കും അഭിഭാഷകർക്കും വരെ നിർമ്മിത ബുദ്ധി (AI), ആധുനിക ഇൻഫർമേഷൻ ടെക്നോളജി എന്നിവയിൽ പരിശീലന ക്ലാസുകൾ നൽകുന്ന സജീവ വിങ്ങാണിത്. ക്ലാസ് റൂം പഠനത്തിൽ ഡിജിറ്റൽ ടൂളുകളും എഐയും എങ്ങനെ ഫലപ്രദമായി പ്രയോജനപ്പെടുത്താം എന്നതിൽ പഠനക്ലാസുകളും സോഷ്യൽ മീഡിയ മാർഗ്ഗനിർദ്ദേശങ്ങളും നൽകുന്നു.',img:''},
+{uid:'hx12',kind:'wing',o:12,year:'',title:'അക്കാദമിക് വിങ്',text:'അധ്യാപകരുടെ അക്കാദമിക മികവ് ഉയർത്തുന്നതിനായി വർഷംതോറും ഡിസംബർ 18-നോടനുബന്ധിച്ച് അന്താരാഷ്ട്ര അറബിക് സെമിനാറും സംസ്ഥാനത്തെ പൊതുവിദ്യാലയങ്ങളിൽ ഭാഷാദിനാചരണ പരിപാടികളും സംഘടിപ്പിക്കുന്നു. കെ-ടെറ്റ് (K-TET) ഉൾപ്പെടെയുള്ള യോഗ്യതകൾ നേടാൻ അധ്യാപകർക്ക് നിരന്തര പിന്തുണയും മാർഗ്ഗനിർദ്ദേശവും നൽകുന്നു.',img:''},
+{uid:'hx13',kind:'wing',o:13,year:'',title:'ഹയർ സെക്കൻഡറി വിങ്',text:'ഹയർ സെക്കൻഡറി വിഭാഗത്തിലെ അറബിക് അധ്യാപകരുടെ സേവന-വേതന പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനും അക്കാദമിക പിന്തുണയും നയപരമായ ഇടപെടലുകളും ഉറപ്പാക്കുന്നതിനും ഈ വിങ് പ്രവർത്തിക്കുന്നു.',img:''},
+{uid:'hx14',kind:'wing',o:14,year:'',title:'അലിഫ് വിങ് (Alif Wing)',text:'ഒന്നാം ക്ലാസ് മുതൽ പന്ത്രണ്ടാം ക്ലാസ് വരെയുള്ള വിദ്യാർത്ഥികളുടെ ഭാഷാശേഷി വളർത്തുന്നതിനായി ജൂലൈ 30 ഭാഷാസമരാനുസ്മരണത്തോടനുബന്ധിച്ച് സ്കൂൾ, ഉപജില്ലാ, ജില്ലാ, സംസ്ഥാന തലങ്ങളിൽ അറബിക് ടാലന്റ് ടെസ്റ്റ് നടത്തുകയും വിജയികൾക്ക് സ്കോളർഷിപ്പുകളും സമ്മാനങ്ങളും നൽകുകയും ചെയ്യുന്നു. സ്കൂളുകളിൽ അലിഫ് അറബിക് ക്ലബ്ബ് രൂപീകരിച്ച് വൈവിധ്യമാർന്ന ഭാഷാ പ്രവർത്തനങ്ങളും ഏകോപിപ്പിക്കുന്നു.',img:''},
+{uid:'hx15',kind:'wing',o:15,year:'',title:'വനിതാ വിങ്ങും "ടീം ഹനൂന"യും',text:'സംഘടനയിൽ വനിതകളുടെ സജീവ പങ്കാളിത്തം ഉറപ്പാക്കുന്ന വനിതാ വിങ്ങിന് കീഴിൽ "ടീം ഹനൂന" എന്ന സന്നദ്ധ ഗ്രൂപ്പ് പ്രവർത്തിക്കുന്നു. പ്രയാസങ്ങൾ അനുഭവിക്കുന്നവരെ ചേർത്തുപിടിക്കാനും വിദ്യാർത്ഥികൾക്കും രക്ഷിതാക്കൾക്കും കൗൺസിലിംഗും മാനസിക പിന്തുണയും നൽകാനും യോഗ്യതയുള്ള വനിതാ അംഗങ്ങൾ ഇതിൽ നേതൃത്വം നൽകുന്നു.',img:''},
+{uid:'hx16',kind:'wing',o:16,year:'',title:'കലാ-കായിക വിങ്ങുകൾ',text:'അധ്യാപകരുടെ സർഗ്ഗാത്മകതയ്ക്കും ആരോഗ്യത്തിനുമായി സി.എച്ച്. മുഹമ്മദ് കോയ സാഹിബിന്റെ സ്മരണാർത്ഥം വാർഷിക സി.എച്ച്. കലാമേളയും വിവിധ കായിക മത്സരങ്ങളും സംഘടിപ്പിക്കുന്നു.',img:''},
+{uid:'hx17',kind:'pub',o:17,year:'',title:'പ്രസിദ്ധീകരണങ്ങൾ',text:'സംഘടനയുടെ ഔദ്യോഗിക മുഖപത്രമായ "അൽ ഇത്തിഹാദ്" വർഷത്തിൽ മൂന്ന് ലക്കങ്ങളായി പ്രസിദ്ധീകരിക്കുന്നു; പൊതുവിദ്യാഭ്യാസ വിഷയങ്ങളും പഠനാർഹമായ ലേഖനങ്ങളും ഇതിൽ ഉൾപ്പെടുന്നു.\nഎല്ലാ അംഗങ്ങൾക്കും വാർഷിക ഡയറിയും കലണ്ടറും അച്ചടിച്ച് നൽകുന്നു.',img:''}
 ];
 
 </script>
@@ -1296,6 +1402,7 @@ function applyData(d) {
  d = d || {};
  KEYS.forEach(k => { ST[k] = (d[k] !== undefined && d[k] !== null && d[k] !== '') ? d[k] : clone(DEF[k]); });
  ST.settings = Object.assign(clone(DEF.settings), ST.settings || {});
+ if (!ST.history.some(h => /^hx/.test(String(h.uid)))) ST.history = clone(SEED_HISTORY).concat(ST.history.filter(h => !/^h[1-5]$/.test(String(h.uid))).map(h => Object.assign({}, h, {kind:h.kind || 'timeline', o:(+h.o || 0) + 100})));
  ST.settings.ticker = String(ST.settings.ticker || '').replace(/\s*·?\s*KATF ഡയറി 2027 ലെ മുഴുവൻ വിവരങ്ങളും ഇപ്പോൾ ആപ്പിൽ\s*/, '').trim();
 }
 function allData() { const o = {}; KEYS.forEach(k => o[k] = ST[k]); return o; }
@@ -1499,7 +1606,7 @@ document.addEventListener('click', e => {
 });
 
 /* ---------- router ---------- */
-const TITLES = {home:['KATF','കേരള അറബിക് ടീച്ചേഴ്സ് ഫെഡറേഷൻ'],leaders:['സംഘടനാ നേതൃത്വം','കമ്മിറ്റികൾ · ഘടന · ഡയറി'],committee:['കമ്മിറ്റികൾ','സംസ്ഥാന · ജില്ല · വിംഗുകൾ'],diary:['KATF ഡയറി 2027','23 വിഭാഗങ്ങൾ'],more:['കൂടുതൽ','എല്ലാ വിഭാഗങ്ങളും'],offices:['വിദ്യാഭ്യാസ ഓഫീസുകൾ','DDE · DEO · AEO ഫോൺ നമ്പറുകൾ'],history:['KATF ചരിത്രം','1958 മുതൽ'],news:['വാർത്തകൾ','അറിയിപ്പുകൾ'],gallery:['ഗ്യാലറി','ഫോട്ടോകൾ'],docs:['ഡൗൺലോഡുകൾ','ഉത്തരവുകൾ · ഫോമുകൾ'],holidays:['അവധി ദിനങ്ങൾ','List of Holidays'],membership:['അംഗത്വം','KATF Membership'],mreg:['മെമ്പർഷിപ്പ് രജിസ്ട്രേഷൻ','Membership Registration'],mdata:['അംഗങ്ങളുടെ വിവരങ്ങൾ','Members Data'],admin:['അഡ്മിൻ പാനൽ','വിവരങ്ങൾ ചേർക്കാനും മാറ്റാനും']};
+const TITLES = {home:['KATF','കേരള അറബിക് ടീച്ചേഴ്സ് ഫെഡറേഷൻ'],leaders:['സംഘടനാ നേതൃത്വം','കമ്മിറ്റികൾ · ഘടന · ഡയറി'],committee:['കമ്മിറ്റികൾ','സംസ്ഥാന · ജില്ല · വിംഗുകൾ'],diary:['KATF ഡയറി 2027','23 വിഭാഗങ്ങൾ'],more:['കൂടുതൽ','എല്ലാ വിഭാഗങ്ങളും'],offices:['വിദ്യാഭ്യാസ ഓഫീസുകൾ','DDE · DEO · AEO ഫോൺ നമ്പറുകൾ'],history:['KATF ചരിത്രം','ചരിത്രവും സംഘടനാ യാത്രയും'],news:['വാർത്തകൾ','അറിയിപ്പുകൾ'],gallery:['ഗ്യാലറി','ഫോട്ടോകൾ'],docs:['ഡൗൺലോഡുകൾ','ഉത്തരവുകൾ · ഫോമുകൾ'],holidays:['അവധി ദിനങ്ങൾ','List of Holidays'],membership:['അംഗത്വം','KATF Membership'],mreg:['മെമ്പർഷിപ്പ് രജിസ്ട്രേഷൻ','Membership Registration'],mdata:['അംഗങ്ങളുടെ വിവരങ്ങൾ','Members Data'],admin:['അഡ്മിൻ പാനൽ','വിവരങ്ങൾ ചേർക്കാനും മാറ്റാനും']};
 let cur = '', curArgs = [];
 function route(keep) {
  const h = decodeURIComponent(HASH.replace(/^#\/?/, '')) || 'home';
@@ -1755,7 +1862,49 @@ SCREENS.offices.after = () => {
 };
 
 /* history */
-SCREENS.history = () => `<div class="hist-hero"><img src="${IMGS.logo}" alt=""><div><b>KATF ചരിത്രം</b><div class="arn">إتحاد معلمي العربية بكيرلا</div></div></div>${ST.history.length ? `<div class="hist">${sortO(ST.history).map((h, i) => `<div class="hi" style="--i:${i}">${h.year ? `<span class="yr">${esc(h.year)}</span>` : ''}<b>${esc(h.title)}</b>${h.text ? `<p>${telLinks(h.text)}</p>` : ''}${h.img ? `<img src="${esc(imgSrc(h.img))}" alt="" loading="lazy" data-lb="hist" data-src="${esc(h.img)}" data-cap="${esc(h.title)}">` : ''}</div>`).join('')}</div>` : '<div class="empty"><span>📜</span>ചരിത്രം ഉടൻ ചേർക്കും</div>'}`;
+const HKIND = {intro:'ആമുഖം', facts:'ഒറ്റനോട്ടത്തിൽ', timeline:'സംഘടനാ യാത്ര (വർഷം സഹിതം)', leaders:'മുൻകാല നേതാക്കൾ (ഓരോ വരിയിൽ ഒരാൾ)', goals:'ഉദ്ദേശ്യലക്ഷ്യങ്ങൾ (ഓരോ വരിയിൽ ഒന്ന്)', note:'സമകാലിക പ്രവർത്തനം', wing:'വിങ്ങുകൾ', pub:'പ്രസിദ്ധീകരണങ്ങൾ'};
+function mono(n) { const w = String(n).split(/\s+/).filter(x => x && !/\./.test(x) && !/^(പ്രൊഫസർ|പ്രൊഫ|ഡോ|മർഹൂം)$/.test(x)); const t = w[0] || String(n); try { return [...new Intl.Segmenter('ml', {granularity:'grapheme'}).segment(t)][0].segment; } catch (_) { return t.slice(0, 1); } }
+function wingIcon(t) { t = String(t); if (/അലിഫ്|alif/i.test(t)) return `<span class="gi3 wimg" style="--a:#16a2b8"><img src="${IMGS.alif}" alt=""></span>`; const m = [[/ഐടി|AI|IT/, 'layers', '#3d6bd8'], [/അക്കാദമിക്/, 'book', '#c8892b'], [/ഹയർ/, 'landmark', '#12a06b'], [/വനിത/, 'users', '#d6336c'], [/കലാ|കായിക/, 'star', '#f08a24']].find(x => x[0].test(t)) || [0, 'star', '#7d4bd1']; return gico(m[1], m[2]); }
+function hLines(text) {
+ const L = String(text || '').split('\n').map(x => x.trim()).filter(Boolean); if (!L.length) return '';
+ let h = '', kv = [];
+ const flushKV = () => { if (kv.length) { h += `<div class="hkv">${kv.map(([k, v]) => `<div><span>${esc(k)}</span><b>${telLinks(v)}</b></div>`).join('')}</div>`; kv = []; } };
+ L.forEach((ln, i) => {
+  const m = ln.match(/^([^:]{2,60}):\s*(.+)$/);
+  if (i > 0 && /:$/.test(ln)) { flushKV(); h += `<h5 class="hsubt">${esc(ln.replace(/:$/, ''))}</h5>`; }
+  else if (i > 0 && m) kv.push([m[1], m[2]]);
+  else { flushKV(); h += `<p>${telLinks(ln)}</p>`; }
+ });
+ flushKV(); return h;
+}
+SCREENS.history = () => {
+ const H = sortO(ST.history); const by = k => H.filter(h => (h.kind || 'timeline') === k);
+ const img = h => h.img ? `<img class="himg" src="${esc(imgSrc(h.img))}" alt="" loading="lazy" data-lb="hist" data-src="${esc(h.img)}" data-cap="${esc(h.title)}">` : '';
+ const sec = (id, title, ico, c, body) => body ? `<section class="hsec" id="h-${id}"><h3 class="hsh">${gico(ico, c)}<span>${title}</span></h3>${body}</section>` : '';
+ const intro = by('intro').map(h => `<div class="hintro">${h.title ? `<h4>${esc(h.title)}</h4>` : ''}${hLines(h.text)}${img(h)}</div>`).join('');
+ const facts = by('facts').map(h => `<div class="hfacts">${String(h.text || '').split('\n').filter(Boolean).map(ln => { const m = ln.match(/^([^:]+):\s*(.+)$/); if (!m) return `<p>${esc(ln)}</p>`; const parts = m[2].split('›').map(x => x.trim()); return `<div class="hf"><span>${esc(m[1])}</span>${parts.length > 1 ? `<div class="hflow">${parts.map((x, i) => `<b>${esc(x)}</b>${i < parts.length - 1 ? '<i>›</i>' : ''}`).join('')}</div>` : `<b>${esc(m[2])}</b>`}</div>`; }).join('')}</div>`).join('');
+ const tl = by('timeline'); const tlH = tl.length ? `<div class="htl">${tl.map((h, i) => `<article class="hev" style="--i:${i}"><div class="hyr"><b>${esc(h.year || '•')}</b></div><div class="hcard">${h.year ? `<span class="yrp">${esc(h.year)}</span>` : ''}<h4>${esc(h.title)}</h4>${hLines(h.text)}${img(h)}</div></article>`).join('')}</div>` : '';
+ const ldr = by('leaders').map(h => `<p class="hnote2">${h.title && by('leaders').length > 1 ? esc(h.title) : ''}</p><div class="hldr">${String(h.text || '').split('\n').map(x => x.trim()).filter(Boolean).map((n, i) => { const m = n.match(/^(.*?)\s*\((.+)\)\s*$/); const nm = m ? m[1] : n; return `<div class="hl${m ? ' fnd' : ''}" style="--i:${i}"><span class="av" style="--c:${PAL[i % PAL.length]};width:46px;height:46px;font-size:19px;font-family:var(--ml-d)">${esc(mono(nm))}</span><div><b>${esc(nm)}</b>${m ? `<small>${esc(m[2])}</small>` : ''}</div></div>`; }).join('')}</div>`).join('');
+ const goals = by('goals').map(h => `<ol class="hgoals">${String(h.text || '').split('\n').map(x => x.trim().replace(/^\d+[.)]\s*/, '')).filter(Boolean).map((g, i) => `<li style="--i:${i}"><span>${i + 1}</span><p>${esc(g)}</p></li>`).join('')}</ol>`).join('');
+ const note = by('note').map((h, i) => `<div class="hnote"><div>${i ? `<h4>${esc(h.title)}</h4>` : ''}${hLines(h.text)}${img(h)}</div></div>`).join('');
+ const wings = by('wing'); const wingsH = wings.length ? `<div class="hwings">${wings.map((h, i) => `<div class="hw" style="--i:${i}"><div class="hwh">${wingIcon(h.title)}<h4>${esc(h.title)}</h4></div>${hLines(h.text)}${img(h)}</div>`).join('')}</div>` : '';
+ const pub = by('pub').map(h => `<div class="hpub"><div class="hpubi">${gico('news', '#e53935')}<b>അൽ ഇത്തിഹാദ്</b><small>KATF മുഖപത്രം</small></div><div class="hpubt">${String(h.text || '').split('\n').filter(Boolean).map(x => `<p>${telLinks(x)}</p>`).join('')}${img(h)}</div></div>`).join('');
+ const other = H.filter(h => h.kind && !HKIND[h.kind]).map(h => `<div class="hcard">${h.year ? `<span class="yr">${esc(h.year)}</span>` : ''}<h4>${esc(h.title)}</h4>${hLines(h.text)}${img(h)}</div>`).join('');
+ const nav = [['intro','ആമുഖം'],['journey','യാത്ര'],['leaders','നേതാക്കൾ'],['goals','ലക്ഷ്യങ്ങൾ'],['now','പ്രവർത്തനങ്ങൾ'],['wings','വിങ്ങുകൾ'],['pub','പ്രസിദ്ധീകരണം']];
+ return `<header class="hhero"><div class="hh-pat" aria-hidden="true"></div><span class="hlogo"><img src="${IMGS.logo}" alt="KATF"></span><small>KATF · ചരിത്രം</small><h2>കേരള അറബിക് ടീച്ചേഴ്‌സ് ഫെഡറേഷൻ</h2><p>ചരിത്രവും സംഘടനാ യാത്രയും</p><div class="arn">إتحاد معلمي العربية بكيرلا</div>
+  <div class="hmiles"><div><b>95%</b><small>അറബി അധ്യാപകർ അംഗങ്ങൾ</small></div><div><b>1944</b><small>തുടക്കം</small></div><div><b>1958</b><small>KATF രൂപീകരണം</small></div><div><b>1974</b><small>സർക്കാർ അംഗീകാരം</small></div></div></header>
+ <nav class="hnav chips scroll">${nav.map(n => `<button class="chip" data-jump="h-${n[0]}">${n[1]}</button>`).join('')}</nav>
+ ${sec('intro', 'ആമുഖം', 'history', '#c8892b', intro + facts)}
+ ${sec('journey', 'സംഘടനാ യാത്ര', 'calendar', '#12a06b', tlH)}
+ ${sec('leaders', by('leaders')[0] ? esc(by('leaders')[0].title) : 'മുൻകാല നേതാക്കന്മാർ', 'users', '#3d6bd8', ldr ? `<p class="hlead">കെ.എ.ടി.എഫിന്റെയും അതിന്റെ പ്രാരംഭ കൂട്ടായ്മകളുടെയും വളർച്ചയ്ക്കും അധ്യാപക മുന്നേറ്റങ്ങൾക്കും ദിശാബോധം നൽകിയ പ്രമുഖ മുൻകാല നേതാക്കന്മാർ</p>${ldr}` : '')}
+ ${sec('goals', 'ഉദ്ദേശ്യലക്ഷ്യങ്ങൾ', 'star', '#7d4bd1', goals)}
+ ${sec('now', by('note')[0] ? esc(by('note')[0].title) : 'സമകാലിക പ്രവർത്തനങ്ങൾ', 'scale', '#0b5a45', note)}
+ ${sec('wings', 'വിങ്ങുകൾ', 'layers', '#16a2b8', wingsH)}
+ ${sec('pub', 'പ്രസിദ്ധീകരണങ്ങൾ', 'news', '#e53935', pub)}
+ ${other ? sec('more', 'കൂടുതൽ', 'pen', '#6b7d74', other) : ''}
+ ${!H.length ? '<div class="empty"><span>📜</span>ചരിത്രം ഉടൻ ചേർക്കും</div>' : ''}`;
+};
+SCREENS.history.after = () => { const n = $('.hnav'); n && n.addEventListener('click', e => { const b = e.target.closest('[data-jump]'); if (!b) return; const t = document.getElementById(b.dataset.jump); if (t) { const y = t.getBoundingClientRect().top + scrollY - 76; scrollTo({top:y, behavior:'smooth'}); } $$('.hnav .chip').forEach(c => c.setAttribute('aria-pressed', c === b)); }); };
 
 SCREENS.news = () => { const L = ST.news.slice().sort((a, b) => String(b.date).localeCompare(String(a.date))); return `<div class="sh" style="--c:#e53935"><span class="num">📰</span><h2><span>NEWS &amp; NOTICES</span>വാർത്തകൾ</h2></div>${L.length ? `<div class="news">${L.map(newsCard).join('')}</div>` : '<div class="empty"><span>📰</span>വാർത്തകളില്ല</div>'}`; };
 SCREENS.gallery = (al = '') => {
@@ -1784,7 +1933,7 @@ const ADM = {ok:false, view:'', editing:false, q:'', f:''};
 try { ADM.ok = sessionStorage.getItem('katf_adm') === '1'; } catch (_) {}
 const AF = {
  news:{t:'വാർത്തകൾ / അറിയിപ്പുകൾ',ic:'📰',c:'#e53935',f:[['title','തലക്കെട്ട്','text',1],['date','തീയതി','date'],['text','വിവരണം','textarea'],['img','ചിത്രം','img'],['file','PDF / രേഖ','file'],['imp','പ്രധാനം?','select',0,['no','yes']]],row:x=>[x.title,fmtDate(x.date),x.img]},
- history:{t:'KATF ചരിത്രം',ic:'📜',c:'#a5631a',f:[['year','വർഷം','text'],['title','തലക്കെട്ട്','text',1],['text','വിവരണം','textarea'],['img','ചിത്രം','img'],['o','ക്രമനമ്പർ','number']],row:x=>[x.title,x.year,x.img]},
+ history:{t:'KATF ചരിത്രം',ic:'📜',c:'#a5631a',f:[['kind','ഭാഗം','select',1,Object.keys(HKIND),'intro = ആമുഖം · facts = ഒറ്റനോട്ടത്തിൽ · timeline = സംഘടനാ യാത്ര · leaders = മുൻകാല നേതാക്കൾ · goals = ലക്ഷ്യങ്ങൾ · note = സമകാലിക പ്രവർത്തനം · wing = വിങ്ങുകൾ · pub = പ്രസിദ്ധീകരണം'],['year','വർഷം / തീയതി (യാത്രയ്ക്ക്)','text'],['title','തലക്കെട്ട്','text',1],['text','വിവരണം','textarea',0,null,'നേതാക്കളും ലക്ഷ്യങ്ങളും: ഓരോ വരിയിൽ ഒന്ന്. "പേര്: വിവരം" എന്ന വരികൾ പട്ടികയായി കാണിക്കും.'],['img','ചിത്രം','img'],['o','ക്രമനമ്പർ','number']],row:x=>[x.title,(HKIND[x.kind]||'സംഘടനാ യാത്ര')+(x.year?' · '+x.year:''),x.img]},
  state:{key:'people',grp:'state',t:'സംസ്ഥാന ഭാരവാഹികൾ / എക്സിക്യൂട്ടീവ്',ic:'🏛️',c:'#127a4a',f:[['role','സ്ഥാനം','text',1,null,'ഉദാ: പ്രസിഡന്റ്, വൈസ് പ്രസിഡന്റ്, എക്സിക്യൂട്ടീവ് അംഗം'],['name','പേര്','text',1],['phone','മൊബൈൽ','tel'],['photo','ഫോട്ടോ','img'],['o','ക്രമനമ്പർ','number']],row:x=>[x.name,x.role+(x.phone?' · '+x.phone:''),x.photo]},
  council:{key:'people',grp:'council',t:'സംസ്ഥാന കൗൺസിലർമാർ',ic:'🎖️',c:'#2f3b9b',f:[['sub','ജില്ല','select',1,DISTRICTS],['name','പേര്','text',1],['role','സ്ഥാനം','text'],['phone','മൊബൈൽ','tel'],['photo','ഫോട്ടോ','img'],['o','ക്രമനമ്പർ','number']],row:x=>[x.name,x.sub+(x.phone?' · '+x.phone:''),x.photo]},
  district:{key:'people',grp:'district',t:'ജില്ലാ കമ്മിറ്റി ഭാരവാഹികൾ',ic:'🗺️',c:'#0e8a8f',f:[['sub','ജില്ല','select',1,DISTRICTS],['role','സ്ഥാനം','text',1],['name','പേര്','text',1],['phone','മൊബൈൽ','tel'],['photo','ഫോട്ടോ','img'],['o','ക്രമനമ്പർ','number']],row:x=>[x.name,x.sub+' · '+x.role,x.photo]},
